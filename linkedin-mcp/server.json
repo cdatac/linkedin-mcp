@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "linkedin": {
+      "command": "python",
+      "args": ["-m", "linkedin_mcp.server"],
+      "env": {
+        "LINKEDIN_EMAIL": "YOUR_LINKEDIN_EMAIL",
+        "LINKEDIN_PASSWORD": "YOUR_LINKEDIN_PASSWORD",
+        "LINKEDIN_MCP_HEADLESS": "true",
+        "LINKEDIN_MCP_BROWSER": "chromium"
+      }
+    }
+  }
+}
