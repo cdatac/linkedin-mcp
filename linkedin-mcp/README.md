@@ -29,7 +29,7 @@ Step 2: confirm=True   →  executes the action
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourname/linkedin-mcp.git
+git clone https://github.com/cdatac/linkedin-mcp.git
 cd linkedin-mcp
 ```
 
